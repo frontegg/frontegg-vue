@@ -1,5 +1,15 @@
 # Change Log
 
+## [4.18.1](https://github.com/frontegg/frontegg-vue/compare/v4.18.0...v4.18.1) (2026-12-16)
+
+- FR-29321 - Fixed login box treating redirect path prefixes as Frontegg routes
+
+
+- FR-24457 - Fixed account search showing results of an older search
+- FR-27918 - Fixed SSO guide IdPs staying disabled after going back
+
+
+
 ## [4.18.0](https://github.com/frontegg/frontegg-vue/compare/v4.17.3...v4.18.0) (2026-11-26)
 
 - FR-28678 - Fixed ua-parser-js ReDoS in the admin portal

@@ -1,1 +1,1 @@
-export default { version: '4.18.0' };
+export default { version: '4.18.1' };
